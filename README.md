@@ -1,16 +1,16 @@
-# project_name
+# project_initialization
 
-A new Flutter project.
+A Flutter project starter with the default template and a single `lib/main.dart`. It is a scaffold for new apps, not a finished project.
 
-## Getting Started
+## Run
 
-This project is a starting point for a Flutter application.
+```bash
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+The SDK constraint is Dart 2.19, so use a matching Flutter version.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Status
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Kept as a starting point. It is not actively maintained.
